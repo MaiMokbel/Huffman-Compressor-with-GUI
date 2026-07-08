@@ -60,27 +60,23 @@ For decompression:
 3. Decode bitstream
 4. Restore original file
 
----
 
 ### Project Structure
-
-
 ByteSquisher
 │
-├── Documentation
 │
 ├── Final_HCProject
 │   ├── C++ Source Files
 │   ├── Header Files
 │   └── Visual Studio Project
 │
-├── lilly_mai_gui
+├── gui
 │   ├── Windows Forms Source
 │   ├── Resources
 │   ├── Properties
 │   └── GUI Project
 │
-├── Lilly_Mai_FinalProject.sln
+├── .sln
 ├── README.md
 ├── LICENSE
 └── .gitignore
@@ -93,17 +89,15 @@ ByteSquisher
 
 
 ### Compression Process
+to compress click on add file ,you can choose (browse) multiple files to be compressed at the same time usnig Multithreading ,then choose buffer size ,then compress
 
-> *(Insert screenshot here)*
 
-
+<img width="1517" height="727" alt="image" src="https://github.com/user-attachments/assets/560a9b53-7ef2-440f-ba25-ff3deaee2f05" />
 
 
 
 ### Decompression Process
-
-> *(Insert screenshot here)*
-
+to decompress click on add file ,you can choose (browse) multiple files to be decompressed at the same time usnig Multithreading ,then choose buffer size ,then decompress ,also there is an option to delete  (remove a selected file)
 
 
 ### Building the Project
