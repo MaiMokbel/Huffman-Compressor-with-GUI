@@ -61,26 +61,6 @@ For decompression:
 4. Restore original file
 
 
-### Project Structure
-ByteSquisher
-│
-│
-├── Final_HCProject
-│   ├── C++ Source Files
-│   ├── Header Files
-│   └── Visual Studio Project
-│
-├── gui
-│   ├── Windows Forms Source
-│   ├── Resources
-│   ├── Properties
-│   └── GUI Project
-│
-├── .sln
-├── README.md
-├── LICENSE
-└── .gitignore
-
 
 ### Screenshots
 
