@@ -96,7 +96,7 @@ to compress click on add file ,you can choose (browse) multiple files to be comp
 
 
 
-### Decompression Process
+### Decompression Process 
 to decompress click on add file ,you can choose (browse) multiple files to be decompressed at the same time usnig Multithreading ,then choose buffer size ,then decompress ,also there is an option to delete  (remove a selected file)
 
 
